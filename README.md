@@ -14,5 +14,10 @@ Proyecto desarrollado durante **CyberHack Fest 2026** — una herramienta de ges
 - 🔐 Controlá el acceso — permisos por rol
 
 ---
+## ¿Cómo ejecutar?
+```
+python3 main.py
+```
+---
 
 MIT License
